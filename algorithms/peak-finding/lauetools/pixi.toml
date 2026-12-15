@@ -1,0 +1,20 @@
+[workspace]
+name = "lauetools-peakfinder"
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64"]
+
+[dependencies]
+python = "3.11.*"
+numpy = "==1.26.4"
+scipy = "==1.17.1"
+scikit-image = "==0.26.0"
+matplotlib = "==3.11.2"
+pytest = ">=9.2.0,<10"
+
+[activation]
+env = { PYTHONPATH = "src" }
+
+[tasks]
+check = "python -c \"from lauetools_peakfinder import find_peaks; print('OK')\""
+test-minimal = "pytest tests/test_unit.py tests/test_regression.py -v"
+test-all = "pytest tests -v"
