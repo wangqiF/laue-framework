@@ -8,6 +8,7 @@
 
 ## Git 节奏
 
+- **Git 操作由用户自行执行**：助手不运行 `git commit`、`git tag`、`git push` 等写操作，只在用户要求时提供命令文本。
 - 每完成一个可验收垂直切片，立即提交，提交信息使用 `type(scope): summary`。
 - 验收通过后打语义化 tag；例如 PeakFinder 逐位一致验收通过后打 `peakfinder-parity-ok`。
 - `pixi.lock` 必须提交；`.pixi/`、`__pycache__/`、`.pytest_cache/` 必须忽略。
