@@ -5,8 +5,11 @@ import os
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "src"
+HERE = Path(__file__).resolve()
+ROOT = HERE.parents[2]        # peak-finding/：共享数据 data/ 的上一级
+COMPONENT = HERE.parents[1]   # lauetools/：组件根目录
+SRC = COMPONENT / "src"       # 真正的源码在这里（修正点）
+
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 

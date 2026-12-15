@@ -45,3 +45,5 @@ results/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+!algorithms/peak-finding/data/images/*.tif
